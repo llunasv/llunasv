@@ -16,4 +16,4 @@
 
 Google UX Design Professional Certificate · Google AI Essentials
 
-📫 Email: [vladaglov@gmail.com] · 💼 [LinkedIn](https://www.linkedin.com/in/vladyslava-hlovatska)
+📫 Email: vladaglov@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/vladyslava-hlovatska)
